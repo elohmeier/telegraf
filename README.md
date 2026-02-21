@@ -24,7 +24,7 @@ Users can choose plugins from a wide range of topics, including but not limited
 to:
 
 * Devices: [OPC UA][], [Modbus][]
-* Logs: [File][], [Tail][], [Directory Monitor][]
+* Logs: [File][], [Journald][], [Tail][], [Directory Monitor][]
 * Messaging: [AMQP][], [Kafka][], [MQTT][]
 * Monitoring: [OpenTelemetry][], [Prometheus][]
 * Networking: [Cisco TelemetryMDT][], [gNMI][]
@@ -102,6 +102,7 @@ and feature requests only.
 [File]: https://github.com/influxdata/telegraf/tree/master/plugins/inputs/file
 [Tail]: https://github.com/influxdata/telegraf/tree/master/plugins/inputs/tail
 [Directory Monitor]: https://github.com/influxdata/telegraf/tree/master/plugins/inputs/directory_monitor
+[Journald]: https://github.com/influxdata/telegraf/tree/master/plugins/inputs/journald
 [AMQP]: https://github.com/influxdata/telegraf/tree/master/plugins/inputs/amqp_consumer
 [Kafka]: https://github.com/influxdata/telegraf/tree/master/plugins/inputs/kafka_consumer
 [MQTT]: https://github.com/influxdata/telegraf/tree/master/plugins/inputs/mqtt_consumer
